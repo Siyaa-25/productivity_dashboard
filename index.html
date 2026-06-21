@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Productivity Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>🚀</h2>
+
+<a href="#">Dashboard</a>
+<a href="#">Tasks</a>
+<a href="#">Calendar</a>
+<a href="#">Stats</a>
+<a href="#">Settings</a>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<header>
+
+<div>
+<h1>Good Morning ☀️</h1>
+<p>Stay focused. Stay productive.</p>
+</div>
+
+<div id="date"></div>
+
+</header>
+
+
+<div class="cards">
+
+<!-- Clock -->
+
+<div class="card">
+
+<h2>Clock</h2>
+
+<div class="clock">
+
+<div id="digitalClock">
+00:00:00
+</div>
+
+</div>
+
+</div>
+
+<!-- Notes -->
+
+<div class="card">
+
+<h2>Notes</h2>
+
+<input
+id="noteInput"
+placeholder="Write notes..."
+>
+
+<button onclick="addNote()">
+Add
+</button>
+
+<ul id="notes"></ul>
+
+</div>
+
+
+<!-- Calculator -->
+
+<div class="card">
+
+<h2>Calculator</h2>
+
+<input
+id="display"
+readonly
+>
+
+<div class="grid">
+
+<button onclick="press('7')">7</button>
+<button onclick="press('8')">8</button>
+<button onclick="press('9')">9</button>
+<button onclick="press('/')">÷</button>
+
+<button onclick="press('4')">4</button>
+<button onclick="press('5')">5</button>
+<button onclick="press('6')">6</button>
+<button onclick="press('*')">×</button>
+
+<button onclick="press('1')">1</button>
+<button onclick="press('2')">2</button>
+<button onclick="press('3')">3</button>
+<button onclick="press('-')">−</button>
+
+<button onclick="press('0')">0</button>
+<button onclick="press('.')">.</button>
+
+<button onclick="calculate()">=</button>
+
+<button onclick="press('+')">
++
+</button>
+
+</div>
+
+<button class="clear"
+onclick="clearDisplay()">
+Clear
+</button>
+
+</div>
+
+</div>
+
+<div class="quote">
+
+⭐ Success is the sum of small efforts.
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
